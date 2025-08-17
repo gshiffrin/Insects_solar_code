@@ -1,0 +1,295 @@
+Column name,File name where column is found in,Explanation
+Date,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Qplants_FS1, 
+4) Qplants_FS2, 
+5) Qpoll_FS1,
+6) Qpoll_FS2, 
+7) Tgen_FS1, 
+8) Tgen_FS2, 
+9) Tplants_FS1, 
+10) Tplants_FS2, 
+11) Tpoll_FS1, 
+12) Tpoll_FS2","Date when surveys were conducted, american date where year/month/date"
+Site_ID,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Qplants_FS1, 
+4) Qplants_FS2, 
+5) Qpoll_FS1,
+6) Qpoll_FS2, 
+7) Tgen_FS1, 
+8) Tgen_FS2, 
+9) Tplants_FS1, 
+10) Tplants_FS2, 
+11) Tpoll_FS1, 
+12) Tpoll_FS2",Site where data is collected from
+Loc,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Qplants_FS1, 
+4) Qplants_FS2, 
+5) Qpoll_FS1,
+6) Qpoll_FS2, 
+7) Tgen_FS1, 
+8) Tgen_FS2, 
+9) Tplants_FS1, 
+10) Tplants_FS2, 
+11) Tpoll_FS1, 
+12) Tpoll_FS2","Stands for ""sub-location"" where there are three abbiratations: 1) ""ED"" stands for data collected in the interior edge perimeter of site, 2) ""BR"" stands for data collected between the rows of panels, 3) ""UP"" stands for data collected directly under the panels"
+Round,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Qplants_FS1, 
+4) Qplants_FS2, 
+5) Qpoll_FS1,
+6) Qpoll_FS2, 
+7) Tgen_FS1, 
+8) Tgen_FS2, 
+9) Tplants_FS1, 
+10) Tplants_FS2, 
+11) Tpoll_FS1, 
+12) Tpoll_FS2",Has five options R1 through R5 where R stands for round. Each filed season we have five rounds or replicates where we visited the site and conducted surveys
+Lat,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Tgen_FS1, 
+4) Tgen_FS2",Stands for latitude
+Long,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Tgen_FS1, 
+4) Tgen_FS2",Stands for longitude
+Qnum,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Qplants_FS1, 
+4) Qplants_FS2, 
+5) Qpoll_FS1,
+6) Qpoll_FS2","This is the individual quadrat number, numbers range from 1-16 where one whole quadrat survey has a total of 16 quadrats"
+Tnum,"1) Tgen_FS1, 
+2) Tgen_FS2, 
+3) Tplants_FS1, 
+4) Tplants_FS2, 
+5) Tpoll_FS1, 
+6) Tpoll_FS2","This is the individual transects number, numbers range from 1-8 where one whole transect survey has a total of 8 transects"
+Plant_taxa,"1) Qplants_FS1, 
+2) Qplants_FS2, 
+3) Qpoll_FS1,
+4) Qpoll_FS2, 
+5) Tplants_FS1, 
+6) Tplants_FS2, 
+7) Tpoll_FS2",Flower taxa either listed as the scientific species name or at the genus level
+Poll_timer_set,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Tgen_FS1, 
+4) Tgen_FS2",This columns represents if we set a timer (5 minute at the quadrats/7.5 for the transects) to record insect visits. If a no is written in a cell this represents that no flowers were present and that is why no timer was set 
+Who_took_pic,"1) Qgen_FS1, 
+2) Qgen_FS2",Cells are filled with two letters that are the persons initials of who took the photo of the quadrat 
+Plant_M_height,"1) Qgen_FS1, 
+2) Qgen_FS2","This stands for the maximum plant height measured in the quadrad. Measured in centimeters. This is the only vegetation height measurement for 2023 (field season one). While in the second field season this is one of two measurements, where this represents the tallest non-flower vegetation measurement in each quadrat"
+Flower_M_height,1) Qgen_FS1,This stands for the maximum flower height measured in the quadrat; measured in centimeters. This is only documented in the second field season to see if the grass or flower is always the tallest thing
+Bare_soil,"1) Qgen_FS1, 
+2) Qgen_FS2",Categorical data where we categorize the amount of bare soil showing/present in the quadrat 
+BLM_cat,"1) Qgen_FS1, 
+2) Qgen_FS2",This stands for the categorical bloom level where we define the bloom per quadrat as low medium or high
+BLM_imagej,"1) Qgen_FS1, 
+2) Qgen_FS2","BLM stands for bloom, numeric data in this column that was calculated from ImageJ. All data in this column is a proportion out of 100"
+Imagej_who,"1) Qgen_FS1, 
+2) Qgen_FS2",Cells are filled with two letters that are the persons initials of who took analyzed the quadrat photo in ImageJ
+Other_notes,"1) Qgen_FS1, 
+2) Qgen_FS2,
+3) Qplants_FS1, 
+4) Qplants_FS2, 
+5) Qpoll_FS1,
+6) Qpoll_FS2, 
+7) Tgen_FS1, 
+8) Tgen_FS2, 
+9) Tplants_FS1, 
+10) Tplants_FS2, 
+11) Tpoll_FS1, 
+12) Tpoll_FS2",Cells filled with words that describe any other notes related to the row of data
+Twstripe,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2","Stands for two stripe bumble bee, this is morpho-group where any bumble with two fully yellow T1 and T2 hair bands are present they were categorized as such. Cells in this column are filled with count of how many individuals of this taxa type were observed"
+Bimp,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2","Stands for Bombus impatiens, cells in this column are filled with count of how many individuals of this taxa type were observed"
+Bgris,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2","Stands for Bombus griseocollis, cells in this column are filled with count of how many individuals of this taxa type were observed"
+Btern,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2","Stands for Bombus ternarius, cells in this column are filled with count of how many individuals of this taxa type were observed"
+Bperplex,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2","Stands for Bombus perplexus, cells in this column are filled with count of how many individuals of this taxa type were observed"
+Bfervidus,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2","Stands for Bombus fervidus, cells in this column are filled with count of how many individuals of this taxa type were observed"
+Bombus_spp,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2","Stands for all bumble bees in the field that were documented to the genus level (Bombus), cells in this column are filled with count of how many individuals of this taxa type were observed"
+Nomada,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Ceratina,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Xylocopa_virginica,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Melissodes_bimaculatus,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Halictidae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Agapostemon ,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Megachilidae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Apis_mellifera,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Other_Bee,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Other_bee stands for any insect in the field that was identified to be a bee but we couldn't identify what it was beyond that. Cells in this column are filled with count of how many individuals of this taxa type were observed
+Lepidoptera,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Hemaris_thysbe,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Nymphalidae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Danaus_plexippus,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Hesperiidae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Pieridae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Asilidae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Diptera,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Syrphidae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Vespoidea,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Coleoptera,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Coccinellidae,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Popillia_japonica,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Chauliognathus_pensylvanicus,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Tetraopes_tetrophthalmus,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+Hemiptera,"1) Qpoll_FS1, 
+2) Qpoll_FS2, 
+3) Tpoll_FS1, 
+4) Tpoll_FS2",Cells in this column are filled with count of how many individuals of this taxa type were observed
+What,"1) Daily_FS1,
+2) Daily_FS2","Represents what survey took place, where Q represents quadrats and T represents transects"
+Qvis_no,"1) Daily_FS1,
+2) Daily_FS2",This is the total number of quadrat visits conducted per field season (this is not a continuous count where 2024 starts off where 2023 numbers ended). If an NA is listed then that means that row is for transect data
+Overall_visit_no,"1) Daily_FS1,
+2) Daily_FS2",This is the total number of visits per survey type and per field season (this is not a continuous count where 2024 starts off where 2023 numbers ended). 
+Temp_mean,"1) Daily_FS1,
+2) Daily_FS2",Temperature was taken from the weather app on our phones in Fahrenheit. We took the temperature multiple times throughout each site visit and we calculated the mean temperature in this column
+Clouds,"1) Daily_FS1,
+2) Daily_FS2",Categorical data where clouds for that site visit when we are collecting data are described as low medium or high
+Clouds_perc_range,"1) Daily_FS1,
+2) Daily_FS2",During each survey we wrote down at the top of each page the current visual estimated proportion of clouds from 0-100%. We did this every 3 quadrats and every 2 transects as the papers were formatted that way. The first number in the range is the first estimated percent written and the second number is the last number written (this can show clouds increasing over the site visit if 15-90% or decreasing if 100-20%)
+Observers,"1) Daily_FS1,
+2) Daily_FS2",Cells are filled with the initials of the people who were at that site visit
+"Who_did_what_survey","1) Daily_FS1,
+2) Daily_FS2",This column specifies what each person did. Cells will have the initials of the person/people and describe what they did. If cells are the exact same as the observers column then each person did the exact same thing and collected the data together
+Insect_taxa_type,"1) Insect_info",Name used to categorize an insect
+Taxonomy_rank,"1) Plant_info,
+2) Insect_info",Taxonomic level that the insect or flower taxa was identified to
+Kingdom,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower kingdom
+Phylum,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower phylum
+Class,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower class
+Order,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower order
+Epifamily,"1) Insect_info",Taxonomic insect epifamily
+Superfamily,"1) Insect_info",Taxonomic insect superfamily
+Family,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower family
+Tribe,"1) Insect_info",Taxonomic insect tribe
+Genus,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower genera
+Morpho-species,"1) Insect_info",Taxonomic insect morpho-species
+Species,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower species
+Species_cons,,Taxonomic flower species conservative listing where we recategorized taxa to make the hard to visually identify species at the larger taxonomic level where some species were recategorized to the genus level
+Common_name,"1) Plant_info,
+2) Insect_info",Taxonomic insect or flower common (non-scientific) name
+Plant_taxa_conservative,"1) Plant_info
+",Taxonomic flower conservative category where we recategorized taxa to make the hard to visually identify species at the larger taxonomic level where some species were recategorized to the genus level
+Native_plant_consv,"1) Plant_info
+","This is a column that has three options for the cells where: 1) Yes represents the conservative flower taxa that is native to the continental united states 2) No represents the conservative flower taxa that is non-native to the continental united states, 3) Genus represents the flowers categorized to the genus level"
+Native_plant_consv,"1) Plant_info
+","This is a column that has three options for the cells where 1) Yes represents flower taxa that are native to the continental united states 2) No represents flower taxa that are non-native to the continental united states, 3) Genus represents the flowers categorized to the genus level"
+Origin_if_not_Nat,"1) Plant_info
+",This stands for the origin of the flower taxa if it is not native to the united states. If a cell has NA it is either native to the US or documented to the genus level
+Origin_link,1) Plant_info,Website link to where we cite our native or not categorization
+NR_size_m2,1) Site_info,Represents the site size in meters squared
+NR_acres,1) Site_info,Represents the site size in acres
+AL_forest,1) Site_info,Represents the proportion of surrounding forest in a 1 kilometer radius around each site
+AL_agri,1) Site_info,Represents the proportion of surrounding agriculuture in a 1 kilometer radius around each site
+AL_developed,1) Site_info,Represents the proportion of surrounding developed/urban land in a 1 kilometer radius around each site
+"AL_wetland",1) Site_info,Represents the proportion of surrounding wetland in a 1 kilometer radius around each site
+AL_other,1) Site_info,Represents the proportion of surrounding other land cover types in a 1 kilometer radius around each site
+State,1) Site_info,Represents the united states state ID where the site is located
+Panel_type,1) Site_info,Represents the solar panel type(s) found at the site
+Mowing_type,1) Site_info,Represents the the type of mowing used at the site
+"Poll_certified",1) Site_info,Represents if the site was pollinator certified with the UMass clean energy extension program
+"Seeded_for_poll",1) Site_info,Represents if the site intentially planted flowers with using a seed mix to create pollinator habitat
+"Unique_flw_sown",1) Site_info,Represents the number of unique flower species planted at the sites that used a pollinator friendly seed mix

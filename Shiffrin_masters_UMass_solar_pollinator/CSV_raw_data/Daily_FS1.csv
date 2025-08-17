@@ -1,0 +1,104 @@
+Date,Site_ID,What,Qvis_no,Overall_visit_no,Round,Temp_mean,Clouds,Clouds_perc_rang,Observers,Other_notes
+6/27/2023,BC,Q,SV1,SV1,1A,70,High," start high, go medium then back high",GS_JC,"Inputed into google sheet, missing physical sheet"
+7/11/2023,BC,T,NA,SV2,1B,79,Low,0,GS_JC,
+7/24/2023,BC,Q,SV2,SV3,2A,73,Low, 25-15,GS_JC,
+7/25/2023,BC,T,NA,SV4,2B,70.5,Low, 25-10,GS_JC,
+8/9/2023,BC,Q,SV3,SV5,3A,68.5,Medium, 45- 0,GS_JC,
+8/17/2023,BC,T,NA,SV6,3B,71,High, 100-80,GS_JC,Very windy which may have reduced insect activity during our survey
+8/23/2023,BC,T,NA,SV7,4A,61.5,Low,20-5,GS_JC,Lots of S.caroline bumble activity under the panels that was not accounted for
+9/4/2023,BC,Q,SV4,SV8,4B,74,Low,20-0,GS_LF,Saw a deer inside the fense and a rabit too
+9/20/2023,BC,Q,SV5,SV9,5A,53,Low,0,GS_JC,"Lots of ag, corn field on one side of Q3-4, goldenrod on the other side"
+9/27/2023,BC,T,NA,SV10,5B,50,Low,0,GS_JC,
+7/5/2023,H3,Q,SV1,SV1,1B,78,Low,0,GS_JC,
+7/5/2023,H3,T,NA,SV2,1A,79,Low,0,GS_LF,
+7/19/2023,H3,T,NA,SV3,2A,80,Low,10,GS_JC,
+7/28/2023,H3,Q,SV2,SV4,2B,72,Low,0,GS_JC,
+8/4/2023,H3,Q,SV3,SV5,3A,68.5,High, 50-100,GS_JC,Almost no activity at all today
+8/14/2023,H3,T,NA,SV6,3B,77,Low,20-May,GS_JC,
+8/22/2023,H3,Q,SV4,SV7,4A,72.5,Low,0,GS_JC,
+8/29/2023,H3,T,NA,SV8,4B,78.5,Low,15-Jan,GS_JC,
+9/19/2023,H3,Q,SV5,SV9,5A,70,Medium,85-20,GS_JC,
+9/19/2023,H3,T,NA,SV10,5B,70,Medium,85-20,GS_JC,
+9/22/2023,HC,Q,SV5,SV9,5B,71,Medium,30,GS_JC,"Lots of goldenrod outside the site which has a lot of actvity, asters nearby too, wooly bears on ground, they were activetly mowing the outsdie edge while we were there"
+8/10/2023,HC,Q,SV4,SV6,4A,65,High,90,GS_JC,
+8/2/2023,HC,Q,SV3,SV5,3A,63,Low,0,GS_JC,
+7/14/2023,HC,Q,SV2,SV3,2A,70,High,100,GS_JC,Recently mowed
+6/16/2023,HC,Q,SV1,SV1,1A,70,Low,"Start low, progressed to high",GS_JC_LF,
+7/7/2023,HC,T,NA,SV2,1B,83,Low,10,GS_JC,
+7/20/2023,HC,T,NA,SV4,2B,76,Low,Oct-00,GS_JC,
+8/2/2023,HC,T,NA,SV5,3B,63,Low,0,GS_JC,
+8/24/2023,HC,T,NA,SV7,4B,67.5,Medium, 15-100,GS_JC,
+9/14/2023,HC,T,NA,SV8,5A,73,Low, 5-0,GS_JC,"Lots of goldenrod outside of the site and purple asters, however no bloom in the site"
+9/25/2023,NM,Q,SV5,SV8,5A,,High,100,GS_JC,"Raining hard so no physical copies, we just noted straight into the google sheet"
+8/31/2023,NM,Q,SV4,SV7,4A,58,Low,0,GS_JC,Still almost no bloom after being mowed
+8/11/2023,NM,Q,SV3,SV5,3A,65.25,Low, 0-40,GS_JC,
+7/17/2023,NM,Q,SV2,SV3,2A,74,Medium,80-35,GS_JC,
+6/15/2023,NM,Q,SV1,SV1,1A,60,Low,,GS_JC_LF,
+6/30/2023,NM,T,NA,SV2,1B,79,Medium, 30-40,GS_JC,
+7/31/2023,NM,T,NA,SV4,2B,67,Low,0,GS_JC,
+8/21/2023,NM,T,NA,SV6,3B,68,High,80,GS_JC,Recently mowed no bloom at all
+8/31/2023,NM,T,NA,SV7,4B,58,Low,0,GS_JC,Still almost no bloom after being mowed
+9/25/2023,NM,T,NA,SV8,5B,,High,100,GS_JC,"Raining hard so no physical copies, we just noted straight into the google sheet"
+9/12/2023,OF,Q,SV6,SV10,5B,81,Low, 40-10,GS_JC,
+8/14/2023,OF,Q,SV5,SV7,4A,68.5,High, 30-75,GS_JC,
+8/3/2023,OF,Q,SV4,SV6,3A,80,Medium, 50-0,GS_JC,Windy today and blew my hat off
+7/20/2023,OF,Q,SV3,SV4,2A,67,Low,Oct-00,GS_JC,Recently mowed
+7/5/2023,OF,Q,SV2,SV2,1A,88,Low,10-May,GS_JC,
+6/26/2023,OF,Q,SV1,SV1,1A,80,High," start high, go medium then back high",GS_JC,"Started raining so we left early, only fully completed the edge quads"
+7/5/2023,OF,T,NA,SV2,1B,88,Low,10-May,GS_JC,
+7/11/2023,OF,T,NA,SV3,1B.2,70,Medium,15-35,GS_JC,
+7/27/2023,OF,T,NA,SV5,2B,71,High,100,GS_JC,
+8/3/2023,OF,T,NA,SV6,3B,80,Medium, 50-0,GS_JC,Windy today and blew my hat off
+8/24/2023,OF,T,NA,SV8,4B,60,Medium,50,GS_JC,
+9/5/2023,OF,T,NA,SV9,5A,91,Low,10,GS_LF,LF writing
+9/25/2023,RU,Q,SV5,SV8,5A,,High,100,GS_JC,"Raining hard so no physical copies, we just noted straight into the google sheet"
+8/31/2023,RU,Q,SV4,SV6,4A,65.5,Low,0,GS_JC,
+8/11/2023,RU,Q,SV3,SV4,3A,72.5,Medium, 30-40,GS_JC,
+7/26/2023,RU,Q,SV2,SV3,2A,77,Low, 30-5,GS_JC,
+6/30/2023,RU,Q,SV1,SV1,1A,67,Medium,50-30,GS_JC,
+7/17/2023,RU,T,NA,SV2,1B,82.5,Low,Overcast with smoke,GS_JC,
+7/26/2023,RU,T,NA,SV3,2B,77,Low, 30-5,GS_JC,
+8/21/2023,RU,T,NA,SV5,3B,73,High,80,GS_JC,Just recently mowed
+8/31/2023,RU,T,NA,SV6,4B,65.5,Low,0,GS_JC,
+9/25/2023,RU,T,NA,SV8,5B,,High,100,GS_JC,"Raining hard so no physical copies, we just noted straight into the google sheet"
+9/1/2023,S2,Q,SV5,SV7,5A,63,Low,0,GS_JC,Still no bloom from being mowed
+8/16/2023,S2,Q,SV4,SV7,4A,68,High,100,GS_JC,"Just recently mowed, constant sprinkle"
+8/3/2023,S2,Q,SV3,SV6,3B,70,Low,15-0 ,GS_JC,
+7/12/2023,S2,Q,SV2,SV3,2A,84,Low,0,GS_JC,
+6/19/2023,S2,Q,SV1,SV1,1A,76,High,Start high go med then back to high,GS_JC,
+6/29/2023,S2,T,NA,SV2,1B,72,Low,20-May,GS_JC,
+7/13/2023,S2,T,NA,SV4,2B,83,Medium,20-50,GS_JC,
+8/1/2023,S2,T,NA,SV5,3A,72,Low,15-May,GS_JC,
+9/6/2023,S2,T,NA,SV8,4B,80,Low,0,GS_JC,
+9/28/2023,S2,T,NA,SV9,5B,63,Low, 20-25,GS_JC,
+9/15/2023,TW,Q,SV5,SV8,5B,64,High, 90-75,GS_JC,
+8/22/2023,TW,Q,SV4,SV6,4A,60,Low,0,GS_JC,
+7/27/2023,TW,Q,SV3,SV4,3A,74,High,100,GS_JC,
+7/20/2023,TW,Q,SV2,SV3,2A,75.5,Low,0,GS_JC,
+6/26/2023,TW,Q,SV1,SV1,1A,69,Medium," 40, 90, 40",GS_JC,
+7/7/2023,TW,T,NA,SV2,1B,75,Low,10-May,GS_JC,
+7/20/2023,TW,T,NA,SV3,2B,75.5,Low,0,GS_JC,
+7/31/2023,TW,T,NA,SV5,3B,71,Low, 20-10,GS_JC,
+8/22/2023,TW,T,NA,SV6,4B,60,Low,0,GS_JC,
+9/7/2023,TW,T,NA,SV7,5A,87,Low,0-10,GS_JC,
+9/1/2023,WD,Q,SV5,SV7,5A,57.5,Low,0,GS_JC,"No bloom, very recently mowed"
+8/16/2023,WD,Q,SV4,SV6,4A,64,High,100,GS_JC,Constant sprinkle
+8/1/2023,WD,Q,SV3,SV5,3A,65.5,Low,0,GS_JC,
+7/12/2023,WD,Q,SV2,SV3,2A,74.2,Low,10-May,GS_JC,
+6/22/2023,WD,Q,SV1,SV1,1A,65,High,Start high get lower over time,GS_JC,
+6/29/2023,WD,T,NA,SV2,1B,65,High,90-85,GS_JC,
+7/13/2023,WD,T,NA,SV4,2B,76,Low,0-15,GS_JC,Lots of bee (HB and bumb) activity not counted bc they are on the leaves of P.pea only
+8/1/2023,WD,T,NA,SV5,3B,65.5,Low,0,GS_JC,
+9/6/2023,WD,T,NA,SV8,4B,75,Low,0,GS_JC,"Still very low bloom (about 0%) becasue it was recently mowed, saw a bobcat!, saw three wasps nests hanging from the panels"
+9/21/2023,WD,T,NA,SV9,5B,68,Low,0,GS_JC,
+6/28/2023,WL,Q,SV1,SV1,1A,65.6,High,100-95,GS_JC,Started raining so we left early
+7/6/2023,WL,T,NA,SV2,1B,86,Medium,50,GS_JC,
+7/24/2023,WL,Q,SV2,SV3,2A,78,Medium, 50-40 ,GS_JC,Currently being mowed while we visited
+7/25/2023,WL,Q,SV3,SV4,2B,72,Low,0,GS_JC,
+7/25/2023,WL,T,NA,SV5,2B,72,Low,0,GS_JC,
+8/9/2023,WL,Q,SV4,SV6,3A,78,Low,20,GS_JC,
+8/17/2023,WL,T,NA,SV7,3B,74,High,75,GS_JC,Very windy which may have reduced insect activity during our survey
+8/23/2023,WL,T,NA,SV8,4A,70,Medium,25-30,GS_JC,
+9/4/2023,WL,Q,SV5,SV9,4B,83,Low, 30-0,GS_LF,
+9/20/2023,WL,Q,SV6,SV10,5A,,,,GS_JC,Missing datasheet
+9/27/2023,WL,T,NA,SV11,5B,60,Low,0,GS_JC,
